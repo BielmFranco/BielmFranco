@@ -40,8 +40,6 @@ focus:         Generative AI · Cloud · Autonomous Agents
 status:        [ ACTIVE ] · Open to opportunities
 ```
 
-> Construo sistemas inteligentes que pensam, decidem e executam.
-> Foco em **agentes autônomos**, **Azure AI Foundry** e **infraestrutura cloud-native**.
 
 ---
 
