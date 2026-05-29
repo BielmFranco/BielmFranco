@@ -132,7 +132,6 @@ status:        [ ACTIVE ] · Open to opportunities
 
 [ ORACLE ]
   ▸ Certified AI Foundations Associate  ······················· 2026/05
-  ▸ Oracle AI Foundations  ····································· 2025
 
 [ USP ]
   ▸ Inteligência Artificial  ··································· 2024/07
