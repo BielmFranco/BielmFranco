@@ -152,10 +152,10 @@ status:        [ ACTIVE ] · Open to opportunities
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=BielmFranco&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A0A0F&title_color=22D3EE&icon_color=22D3EE&text_color=E8E8EA" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=BielmFranco&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A0A0F&title_color=22D3EE&icon_color=22D3EE&text_color=E8E8EA&include_all_commits=true&count_private=true" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BielmFranco&layout=compact&theme=tokyonight&hide_border=true&bg_color=0A0A0F&title_color=22D3EE&text_color=E8E8EA" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=BielmFranco&theme=tokyonight&hide_border=true&background=0A0A0F&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" />
+<img src="https://streak-stats.demolab.com?user=BielmFranco&theme=tokyonight&hide_border=true&background=0A0A0F&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&dates=22D3EE&sideLabels=22D3EE" />
 
 </div>
 
