@@ -140,7 +140,7 @@ status:        [ ACTIVE ] · Open to opportunities
   ▸ Informática Básica  ······································· 2024/03
 
 [ FIAP ]
-  ▸ Python Development · Big Data e Analytics · Chatbots  ····· 2024
+  ▸ Python Development · Big Data e Analytics · Chatbots  ····· 2026
 
 [ UDEMY ]
   ▸ Power BI · Sistema Operacional Linux
