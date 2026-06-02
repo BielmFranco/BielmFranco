@@ -152,10 +152,14 @@ status:        [ ACTIVE ] · Open to opportunities
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=BielmFranco&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A0A0F&title_color=22D3EE&icon_color=22D3EE&text_color=E8E8EA&include_all_commits=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BielmFranco&layout=compact&theme=tokyonight&hide_border=true&bg_color=0A0A0F&title_color=22D3EE&text_color=E8E8EA" />
+<p>
+<img src="https://img.shields.io/github/followers/BielmFranco?style=for-the-badge&logo=github&label=FOLLOWERS&labelColor=0A0A0F&color=22D3EE" />
+<img src="https://img.shields.io/github/stars/BielmFranco?style=for-the-badge&logo=github&label=STARS&labelColor=0A0A0F&color=22D3EE" />
+<img src="https://img.shields.io/badge/REPOS-3-22D3EE?style=for-the-badge&logo=github&labelColor=0A0A0F" />
+<img src="https://img.shields.io/badge/STATUS-ACTIVE-22D3EE?style=for-the-badge&labelColor=0A0A0F" />
+</p>
 
-<img src="https://streak-stats.demolab.com?user=BielmFranco&theme=tokyonight&hide_border=true&background=0A0A0F&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&dates=22D3EE&sideLabels=22D3EE" />
+<img src="https://streak-stats.demolab.com?user=BielmFranco&theme=tokyonight&hide_border=true&background=0A0A0F&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&dates=22D3EE&sideLabels=22D3EE" alt="GitHub Streak" />
 
 </div>
 
