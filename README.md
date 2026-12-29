@@ -131,7 +131,7 @@ status:        [ ACTIVE ]
 ### `[03]` Creative AIx
 
 > **TARGET:** Assistente para Windows que planeja e executa tarefas.
-> Colaborador e pesquisador. Modelo local por padrão.
+> Pesquisador e desenvolvedor, em projeto com meu irmão.
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -139,7 +139,7 @@ status:        [ ACTIVE ]
 <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
 </p>
 
-➜ [`access://CreativeAIx`](https://github.com/Creative0AIx/CreativeAIx)
+➜ [`access://CreativeAIx`](https://github.com/Creative0AIx/CreativeAIx) · [`LinkedIn`](https://www.linkedin.com/company/creative-aix/posts/)
 
 </td>
 <td width="50%" valign="top">
