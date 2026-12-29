@@ -38,7 +38,7 @@ research:      Pesquisador & Desenvolvedor @ Creative AIx
 education:     Computer Science · UNIP · 2025—2028
 sector:        Osasco, SP — Brasil
 focus:         Local AI · Automation · Full-stack
-status:        [ ACTIVE ] · Open to opportunities
+status:        [ ACTIVE ]
 ```
 
 
