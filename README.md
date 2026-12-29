@@ -131,7 +131,7 @@ status:        [ ACTIVE ]
 ### `[03]` Creative AIx
 
 > **TARGET:** Assistente para Windows que planeja e executa tarefas.
-> Pesquisador e desenvolvedor, em projeto com meu irmão.
+> Pesquisador e desenvolvedor.
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
